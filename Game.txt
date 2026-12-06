@@ -1,0 +1,38 @@
+Movement & Swapping Summary
+
+Orthogonal Inputs:
+
+You can only press Up, Down, Left, or Right. No diagonal movement.
+
+Line of Sight Raycast:
+
+The moment you press a direction, the game casts a straight line of sight across the grid in that direction.
+
+If a Rock is in Line of Sight (at any distance):
+
+Instant Swap: You do not take a step forward.
+You teleport immediately to the nearest rock's tile in that direction.
+That rock teleports immediately to the tile you were standing on.
+
+If NO Rock is in Line of Sight:
+
+Normal Step: You walk 1 tile forward in that direction.
+No rocks move.
+
+No Pushing:
+
+You cannot push rocks physically into adjacent spaces; every rock relocation happens exclusively through swapping places with your character.
+
+
+The board is 11x11
+There is 3 files for the board, the empty board to show the floor, where the rocks and player are currently at, and the final place all rocks need to be.
+
+Board Legend:
+B = Empty tile
+R = Rock
+P = Player
+Y = yellow button
+W = Wall that is removed when all Y have a rock
+E = the exit the player needs to reach
+
+I need the steps to take for the player to be able to reach the exit (the rocks need to be placed to remove the wall for the player to walk onto the E tile

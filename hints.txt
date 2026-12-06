@@ -1,0 +1,26 @@
+A few hints:
+
+- You need to remove some rocks from the perimeter so that Izzy has some freedom to walk around the center of the square. There always needs to be two gaps on opposite ends so that Izzy can enter the square. Then, while inside the square, Izzy can walk towards any of the other gaps.
+
+- Basically anywhere Izzy can walk, you can drop a rock and then leave the square.
+
+- You can move the gaps around the perimeter, with some restrictions. Just walk into the perimeter, teleport to another point on the perimeter, and walk away from the square.
+
+- At first the problem seemed impossible to me, because the number of rocks in the center seems capped at the number of gaps on the perimeter, minus two (these are the two needed so Izzy can still enter the square). Every time I added a rock to the center, it would always block off at least one new gap. The key insight was that there is a way to break this rule, and squeeze one extra rock in the center compared to the number of gaps in the perimeter.
+
+It's still a long way from these insights to the solution. I had to draw a bunch of diagrams and work backwards.
+
+Okay, a few more hints.
+
+- In my solution, I remove 7 rocks from the perimeter. That's not an exact number, you could probably do it with more or less, but it should give you an idea.
+- Once you have that many rocks removed from perimeter, it's easy to get rocks in the center. The challenge is placing those rocks in a way that doesn't prevent you from filling in most of the gaps on the perimeter.
+- Although I said you can move gaps around the perimeter, I later concluded that the solution doesn't actually need this, and it's probably overcomplicating things.
+- I also don't mess with the rocks in the corners. Those are too hard to put back into place if you ever remove them.
+- You need more than one rock in the center. If you think about the last step, you'll realize that 2 gaps + 1 rock in center won't win.
+
+If you have two gaps, I presume those gaps are on opposite sides of the square? Let's say they're on the first column. That's Izzy's entry way, so that first column needs to be totally clear.
+
+So in the final step, Izzy will walk onto one of the gaps, then swap a crystal onto that spot. You need to close the rest of the gaps before leaving the square, because by filling the first gap, you've blocked off the only entryway. So Izzy swaps with a crystal on the inside of the square. Then Izzy will walk (not teleport) to another gap.
+
+If you think about the requirements, that means you need at least three gaps, and at least two crystals inside the square.
+
